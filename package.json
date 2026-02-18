@@ -1,0 +1,29 @@
+{
+  "name": "evolink-io",
+  "version": "1.0.0",
+  "description": "EvoLink.io - Multiplayer .io game with Phaser 3 and Colyseus",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "vite",
+    "dev:server": "colyseus-dev",
+    "build": "vite build",
+    "build:server": "tsc -p tsconfig.server.json",
+    "start": "node dist/server.js",
+    "test": "echo \"No tests specified\" && exit 0",
+    "lint": "echo \"No linter configured\" && exit 0"
+  },
+  "dependencies": {
+    "colyseus": "^0.15.0",
+    "colyseus.js": "^0.15.0",
+    "phaser": "^3.70.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "typescript": "^5.3.0",
+    "vite": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
